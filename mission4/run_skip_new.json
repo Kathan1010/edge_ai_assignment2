@@ -1,0 +1,137 @@
+{
+ "expected_features": 7199,
+ "lost_features": 5,
+ "bad_crc_back": 0,
+ "packets_sent": 7197,
+ "bytes_sent": 4608000,
+ "send_seconds": 144.00788219997776,
+ "audio_seconds": 144.0,
+ "board": {
+  "why": "end",
+  "frames_ok": 7198,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "seq_gaps": 3,
+  "dup": 0,
+  "samples": 2303040,
+  "stored": 4608000,
+  "where": "psram",
+  "store_full": 0,
+  "features": 7194,
+  "max_us": 498,
+  "avg_us": 447,
+  "uart_errors": 0,
+  "ms": 143992,
+  "lost_samples": 960,
+  "pkt_samples": 320,
+  "gap_at": "10+2,200+1"
+ },
+ "ready": {
+  "fs": 16000,
+  "fmt": "i16",
+  "win": 480,
+  "hop": 320,
+  "nfft": 512,
+  "out": 40,
+  "feat": 1,
+  "store": "psram",
+  "cap": 4608000
+ },
+ "tag": "skip_new",
+ "skip": [
+  10,
+  11,
+  200
+ ],
+ "speed": 1.0,
+ "store": "psram",
+ "n_clips": 144,
+ "wall_s": 144.12000846862793,
+ "crc_sent": "22121e22",
+ "port": "COM9",
+ "crc_store": {
+  "where": "psram",
+  "n": 4608000,
+  "crc": 2428038416
+ },
+ "accounting": {
+  "rows": [
+   [
+    "data packets the laptop sent",
+    7197,
+    7197
+   ],
+   [
+    "packets the board accepted (incl. END)",
+    7198,
+    7198
+   ],
+   [
+    "seq_gaps (missing sequence numbers)",
+    3,
+    3
+   ],
+   [
+    "bad_crc (damaged packets)",
+    0,
+    0
+   ],
+   [
+    "uart_errors",
+    0,
+    0
+   ],
+   [
+    "samples the board received",
+    2303040,
+    2303040
+   ],
+   [
+    "feature frames expected (no loss)",
+    7199,
+    7199
+   ],
+   [
+    "feature frames received",
+    null,
+    7194
+   ],
+   [
+    "bad CRC on the way back",
+    0,
+    0
+   ]
+  ],
+  "frames_overlapping_lost": 5,
+  "frames_should_exist": 7194,
+  "frames_present_correct": 7194,
+  "frames_unexpected": 0,
+  "on_grid": true,
+  "max_diff_db": 0.00019646553248264809,
+  "frames_over_005": 0,
+  "gap_at": "10+2,200+1",
+  "around_gaps": {
+   "3200-3519": [
+    2560,
+    3840,
+    4160,
+    4480,
+    4800
+   ],
+   "3520-3839": [
+    2560,
+    3840,
+    4160,
+    4480,
+    4800
+   ],
+   "64000-64319": [
+    63360,
+    64320,
+    64640,
+    64960,
+    65280
+   ]
+  }
+ }
+}

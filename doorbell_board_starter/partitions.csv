@@ -1,0 +1,10 @@
+# Team 19 partition table for the 16 MB flash of the ESP32-S3 N16R8.
+# Used when Tools > Partition Scheme = Custom (the build copies this file from the sketch folder).
+# One 3 MB app (no OTA: the doorbell is updated over USB) and ~12.9 MB for LittleFS.
+# LittleFS.begin() looks for the label "spiffs", so the data partition must have that name.
+# Name,   Type, SubType,  Offset,   Size
+nvs,      data, nvs,      0x9000,   0x5000
+otadata,  data, ota,      0xe000,   0x2000
+app0,     app,  ota_0,    0x10000,  0x300000
+spiffs,   data, spiffs,   0x310000, 0xCE0000
+coredump, data, coredump, 0xFF0000, 0x10000

@@ -1,0 +1,12 @@
+{
+ "samples": 2304000,
+ "data_packets": 7200,
+ "packets_with_end": 7201,
+ "feature_frames": 7199,
+ "clean_frames": 7056,
+ "straddling_frames": 143,
+ "clean_per_clip": 49,
+ "bytes": 4608000,
+ "seconds_at_speed1": 144.0,
+ "feature_bytes_back": 1303019
+}

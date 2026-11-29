@@ -1,0 +1,34 @@
+{
+ "frames": 7199,
+ "straddling": 143,
+ "clean": 7056,
+ "per_class": {
+  "on": {
+   "all": 1200,
+   "clean": 1176
+  },
+  "off": {
+   "all": 1200,
+   "clean": 1176
+  },
+  "stop": {
+   "all": 1200,
+   "clean": 1176
+  },
+  "go": {
+   "all": 1200,
+   "clean": 1176
+  },
+  "_unknown": {
+   "all": 1200,
+   "clean": 1176
+  },
+  "_silence": {
+   "all": 1199,
+   "clean": 1176
+  }
+ },
+ "clips": 144,
+ "file": "C:\\Users\\katha\\Desktop\\edge_ai_assignment2\\team19_dataset.npz",
+ "bytes": 1016863
+}

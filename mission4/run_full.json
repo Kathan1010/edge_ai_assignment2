@@ -1,0 +1,122 @@
+{
+ "expected_features": 7199,
+ "lost_features": 0,
+ "bad_crc_back": 0,
+ "packets_sent": 7200,
+ "bytes_sent": 4608000,
+ "send_seconds": 144.00749180000275,
+ "audio_seconds": 144.0,
+ "board": {
+  "why": "end",
+  "frames_ok": 7201,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "seq_gaps": 0,
+  "dup": 0,
+  "samples": 2304000,
+  "stored": 4608000,
+  "where": "psram",
+  "store_full": 0,
+  "features": 7199,
+  "max_us": 498,
+  "avg_us": 447,
+  "uart_errors": 0,
+  "ms": 143991,
+  "lost_samples": 0,
+  "pkt_samples": 320,
+  "gap_at": "none"
+ },
+ "ready": {
+  "fs": 16000,
+  "fmt": "i16",
+  "win": 480,
+  "hop": 320,
+  "nfft": 512,
+  "out": 40,
+  "feat": 1,
+  "store": "psram",
+  "cap": 4608000
+ },
+ "tag": "full",
+ "skip": [],
+ "speed": 1.0,
+ "store": "psram",
+ "n_clips": 144,
+ "wall_s": 144.11870670318604,
+ "crc_sent": "22121e22",
+ "port": "COM9",
+ "crc_store": {
+  "where": "psram",
+  "n": 4608000,
+  "crc": 571612706
+ },
+ "accounting": {
+  "rows": [
+   [
+    "data packets the laptop sent",
+    7200,
+    7200
+   ],
+   [
+    "packets the board accepted (incl. END)",
+    7201,
+    7201
+   ],
+   [
+    "seq_gaps (missing sequence numbers)",
+    0,
+    0
+   ],
+   [
+    "bad_crc (damaged packets)",
+    0,
+    0
+   ],
+   [
+    "uart_errors",
+    0,
+    0
+   ],
+   [
+    "samples the board received",
+    2304000,
+    2304000
+   ],
+   [
+    "feature frames expected (no loss)",
+    7199,
+    7199
+   ],
+   [
+    "feature frames received",
+    null,
+    7199
+   ],
+   [
+    "bad CRC on the way back",
+    0,
+    0
+   ]
+  ],
+  "frames_overlapping_lost": 0,
+  "frames_should_exist": 7199,
+  "frames_present_correct": 7199,
+  "frames_unexpected": 0,
+  "on_grid": true,
+  "max_diff_db": 0.00019646553248264809,
+  "frames_over_005": 0,
+  "gap_at": "none",
+  "around_gaps": {}
+ },
+ "save": {
+  "n": 4608000,
+  "us": 10226165,
+  "crc": 571612706
+ },
+ "crc_flash": {
+  "where": "flash",
+  "n": 4608000,
+  "crc": 571612706
+ },
+ "crc_flash_matches_sent": true
+}

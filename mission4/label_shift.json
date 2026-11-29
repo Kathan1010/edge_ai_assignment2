@@ -1,0 +1,9 @@
+{
+ "old_frames": 7196,
+ "old_frames_with_wrong_position": 7186,
+ "old_frames_with_wrong_clip": 425,
+ "old_wrong_clip_per_clip": 2.95,
+ "new_frames": 7194,
+ "shift_after_first_gap": 640,
+ "shift_after_second_gap": 960
+}

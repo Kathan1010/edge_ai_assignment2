@@ -1,0 +1,33 @@
+{
+ "setting": {
+  "fs": 16000,
+  "fmt": "i8",
+  "S": 0.25,
+  "antialias": true
+ },
+ "speed": 2.5,
+ "wall_s": 57.71931576728821,
+ "board": {
+  "why": "end",
+  "frames_ok": 7201,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "seq_gaps": 0,
+  "dup": 0,
+  "samples": 2304000,
+  "stored": 0,
+  "where": "none",
+  "store_full": 0,
+  "features": 7199,
+  "max_us": 490,
+  "avg_us": 447,
+  "uart_errors": 0,
+  "ms": 57598,
+  "lost_samples": 0,
+  "pkt_samples": 320,
+  "gap_at": "none"
+ },
+ "expected": 7199,
+ "received": 7199,
+ "lost_samples": 0
+}

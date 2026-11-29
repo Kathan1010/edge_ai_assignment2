@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.exe
+*.wav
+node_modules/
+
+# course files (not ours to publish)
+speech_pool.npz
+TEAMS.csv
+
+# raw board outputs, re-created by the scripts
+mission2/sent_payload_crc.npy
+mission4/run_*.npz
+mission5/board_*.npz

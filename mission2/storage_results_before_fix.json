@@ -1,0 +1,109 @@
+{
+ "sram": {
+  "info": {
+   "cpu_mhz": 240,
+   "heap_free": 256208,
+   "heap_largest": 204788,
+   "psram_size": 0,
+   "psram_free": 0,
+   "psram_largest": 0,
+   "flash_chip": 16777216,
+   "fs_total": 1441792,
+   "fs_used": 8192,
+   "stored": 0,
+   "where": "none"
+  },
+  "runs": [
+   {
+    "seconds": 2,
+    "asked": 64000,
+    "sent": 64000,
+    "stored": 64000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "6c14ba51"
+   },
+   {
+    "seconds": 4,
+    "asked": 128000,
+    "sent": 128000,
+    "stored": 128000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "ae9bb0b4"
+   },
+   {
+    "seconds": 6,
+    "asked": 192000,
+    "error": "ERR alloc sram want=192000 largest=163828"
+   },
+   {
+    "seconds": 6.3,
+    "asked": 201600,
+    "error": "ERR alloc sram want=201600 largest=159732"
+   },
+   {
+    "seconds": 6.5,
+    "asked": 208000,
+    "error": "ERR alloc sram want=208000 largest=159732"
+   },
+   {
+    "seconds": 7,
+    "asked": 224000,
+    "error": "ERR alloc sram want=224000 largest=155636"
+   },
+   {
+    "seconds": 8,
+    "asked": 256000,
+    "error": "ERR alloc sram want=256000 largest=155636"
+   },
+   {
+    "seconds": 6.0,
+    "asked": 204788,
+    "error": "ERR alloc sram want=204788 largest=151540"
+   },
+   {
+    "seconds": 6.0,
+    "asked": 204789,
+    "error": "ERR alloc sram want=204789 largest=151540"
+   }
+  ]
+ },
+ "psram": {
+  "info": {
+   "cpu_mhz": 240,
+   "heap_free": 241284,
+   "heap_largest": 151540,
+   "psram_size": 0,
+   "psram_free": 0,
+   "psram_largest": 0,
+   "flash_chip": 16777216,
+   "fs_total": 1441792,
+   "fs_used": 8192,
+   "stored": 0,
+   "where": "none"
+  },
+  "runs": [
+   {
+    "seconds": 5,
+    "asked": 160000,
+    "error": "ERR no psram (Tools > PSRAM)"
+   }
+  ],
+  "info_after": {
+   "cpu_mhz": 240,
+   "heap_free": 239152,
+   "heap_largest": 147444,
+   "psram_size": 0,
+   "psram_free": 0,
+   "psram_largest": 0,
+   "flash_chip": 16777216,
+   "fs_total": 1441792,
+   "fs_used": 8192,
+   "stored": 0,
+   "where": "none"
+  }
+ }
+}

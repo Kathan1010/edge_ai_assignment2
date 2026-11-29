@@ -1,0 +1,253 @@
+{
+ "sram": {
+  "info": {
+   "cpu_mhz": 240,
+   "heap_free": 283948,
+   "heap_largest": 229364,
+   "psram_size": 8388608,
+   "psram_free": 8350688,
+   "psram_largest": 8257524,
+   "flash_chip": 16777216,
+   "fs_total": 13500416,
+   "fs_used": 8192,
+   "stored": 0,
+   "where": "none"
+  },
+  "runs": [
+   {
+    "seconds": 2,
+    "asked": 64000,
+    "sent": 64000,
+    "stored": 64000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "6c14ba51"
+   },
+   {
+    "seconds": 4,
+    "asked": 128000,
+    "sent": 128000,
+    "stored": 128000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "ae9bb0b4"
+   },
+   {
+    "seconds": 6,
+    "asked": 192000,
+    "sent": 192000,
+    "stored": 192000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "80f9e950"
+   },
+   {
+    "seconds": 6.3,
+    "asked": 201600,
+    "sent": 201600,
+    "stored": 201600,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "b05d6b24"
+   },
+   {
+    "seconds": 6.5,
+    "asked": 208000,
+    "sent": 208000,
+    "stored": 208000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "da8fe871"
+   },
+   {
+    "seconds": 7,
+    "asked": 224000,
+    "sent": 224000,
+    "stored": 224000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "479deb7f"
+   },
+   {
+    "seconds": 8,
+    "asked": 256000,
+    "error": "ERR alloc sram want=256000 largest=229364"
+   },
+   {
+    "seconds": 6.0,
+    "asked": 229364,
+    "sent": 192000,
+    "stored": 192000,
+    "store_full": 0,
+    "where": "sram",
+    "lost": 0,
+    "crc_sent": "80f9e950"
+   },
+   {
+    "seconds": 6.0,
+    "asked": 229365,
+    "error": "ERR alloc sram want=229365 largest=229364"
+   }
+  ]
+ },
+ "psram": {
+  "info": {
+   "cpu_mhz": 240,
+   "heap_free": 283948,
+   "heap_largest": 229364,
+   "psram_size": 8388608,
+   "psram_free": 8350688,
+   "psram_largest": 8257524,
+   "flash_chip": 16777216,
+   "fs_total": 13500416,
+   "fs_used": 8192,
+   "stored": 0,
+   "where": "none"
+  },
+  "runs": [
+   {
+    "seconds": 5,
+    "asked": 160000,
+    "sent": 160000,
+    "stored": 160000,
+    "store_full": 0,
+    "where": "psram",
+    "lost": 0,
+    "crc_sent": "cb2766ff"
+   },
+   {
+    "seconds": 30,
+    "asked": 960000,
+    "sent": 960000,
+    "stored": 960000,
+    "store_full": 0,
+    "where": "psram",
+    "lost": 0,
+    "crc_sent": "d750d4bb"
+   },
+   {
+    "seconds": 144,
+    "asked": 4608000,
+    "sent": 4608000,
+    "stored": 4608000,
+    "store_full": 0,
+    "where": "psram",
+    "lost": 0,
+    "crc_sent": "22121e22"
+   }
+  ],
+  "info_after": {
+   "cpu_mhz": 240,
+   "heap_free": 283948,
+   "heap_largest": 229364,
+   "psram_size": 8388608,
+   "psram_free": 3632092,
+   "psram_largest": 3538932,
+   "flash_chip": 16777216,
+   "fs_total": 13500416,
+   "fs_used": 8192,
+   "stored": 4608000,
+   "where": "psram"
+  }
+ },
+ "all144": {
+  "info_before": {
+   "cpu_mhz": 240,
+   "heap_free": 283948,
+   "heap_largest": 229364,
+   "psram_size": 8388608,
+   "psram_free": 3632092,
+   "psram_largest": 3538932,
+   "flash_chip": 16777216,
+   "fs_total": 13500416,
+   "fs_used": 8192,
+   "stored": 4608000,
+   "where": "psram"
+  },
+  "bytes": 4608000,
+  "crc_sent": "22121e22",
+  "board": {
+   "why": "end",
+   "frames_ok": 7201,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 0,
+   "dup": 0,
+   "samples": 2304000,
+   "stored": 4608000,
+   "where": "psram",
+   "store_full": 0,
+   "features": 0,
+   "max_us": 0,
+   "avg_us": 0,
+   "uart_errors": 0,
+   "ms": 57599
+  },
+  "crc_psram": {
+   "where": "psram",
+   "n": 4608000,
+   "crc": 571612706
+  },
+  "save": {
+   "n": 4608000,
+   "us": 10188113,
+   "crc": 571612706
+  },
+  "crc_flash": {
+   "where": "flash",
+   "n": 4608000,
+   "crc": 571612706
+  },
+  "info_after": {
+   "cpu_mhz": 240,
+   "heap_free": 283624,
+   "heap_largest": 229364,
+   "psram_size": 8388608,
+   "psram_free": 3632092,
+   "psram_largest": 3538932,
+   "flash_chip": 16777216,
+   "fs_total": 13500416,
+   "fs_used": 4628480,
+   "stored": 4608000,
+   "where": "psram"
+  },
+  "match_psram": true,
+  "match_flash": true
+ },
+ "verify_after_replug": {
+  "info": {
+   "cpu_mhz": 240,
+   "heap_free": 283948,
+   "heap_largest": 229364,
+   "psram_size": 8388608,
+   "psram_free": 8350688,
+   "psram_largest": 8257524,
+   "flash_chip": 16777216,
+   "fs_total": 13500416,
+   "fs_used": 4628480,
+   "stored": 0,
+   "where": "none"
+  },
+  "crc_psram": {
+   "where": "psram",
+   "n": 0,
+   "crc": 0
+  },
+  "crc_flash": {
+   "where": "flash",
+   "n": 4608000,
+   "crc": 571612706
+  },
+  "dump_bytes": 4608000,
+  "dump_seconds": 50.3776957988739,
+  "crc_dump": "22121e22",
+  "crc_sent": "22121e22",
+  "match": true
+ }
+}
