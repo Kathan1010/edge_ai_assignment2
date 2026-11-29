@@ -23,7 +23,7 @@ Board **ESP32S3 Dev Module** · USB CDC On Boot **Enabled** · Flash Size **16MB
 Same as an arduino-cli board string: `esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=16M,PSRAM=opi,PartitionScheme=custom` (esp32 core 3.3.12).
 
 ## Running it
-```
+```bash
 pip install numpy pyserial matplotlib pymupdf
 # put the course file speech_pool.npz next to team_audio.py (not in this repo: it is the instructor's)
 python board_link.py ports
