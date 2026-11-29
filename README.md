@@ -8,7 +8,7 @@ The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed t
 ## The submission
 | What | Where |
 |---|---|
-| Single PDF (mission records 1-5, memo, LLM log, team reflection, data card) | `reports/Team19_Assignment2_Doorbells_Ears.pdf` |
+| Single PDF (mission records 1-5, memo, LLM log, team reflection, data card) | submitted through the form |
 | Board sketch (finished) | `doorbell_board_starter/doorbell_board_starter.ino`, `features.h`, `partitions.csv` |
 | Dataset | `team19_dataset.npz` (7,199 frames × 40 log-mels, label, clip_id, first_sample, straddle) |
 | Data card | `data_card.md` |
@@ -24,7 +24,7 @@ Same as an arduino-cli board string: `esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSiz
 
 ## Running it
 ```bash
-pip install numpy pyserial matplotlib pymupdf
+pip install numpy pyserial matplotlib
 # put the course file speech_pool.npz next to team_audio.py (not in this repo: it is the instructor's)
 python board_link.py ports
 python demo_run.py --port COM9          # the whole demo: info, stream 144 clips, summary, SAVE, unplug, dump+CRC, dataset
@@ -38,8 +38,7 @@ python demo_run.py --port COM9          # the whole demo: info, stream 144 clips
 | `mission3/` | `features_np.py`: NumPy log-mel/MFCC; `features_fast.h` (= the board's features.h); `features_starter.h`; `host_test.cpp` + `host_compare.py`: board C++ tested on the laptop; `mission3_board.py`, `mission3_plots.py` |
 | `mission4/` | `mission4.py`: predict / run / account / speedtest / dataset; `mission4_plots.py` (label shift) |
 | `mission5/` | `mission5.py`: board runs for int8 / 8 kHz, laptop-vs-board differences, heat maps, nearest-centroid classifier |
-| `reports/` | `make_submission.py` rebuilds every report and the single PDF from the result files and `roles.json`; the generators are in `_generator/` (Node + docx) |
 
-Raw board outputs of mission 4/5 runs (`*.npz`) are not committed; each script re-creates them, and every number used in the reports is in the committed `*.json` result files.
+Raw board outputs of mission 4/5 runs (`*.npz`) are not committed; each script re-creates them, and every number used in our PDF is in the committed `*.json` result files.
 
-`team_audio.py` and the course README (renamed to `TEMPLATE_README.md`) come from the course template and are unchanged. We changed `board_link.py` in three small places, each marked "team 19": the SAVE timeout, and `spp=` in the STREAM command.
+`team_audio.py` comes from the course template and is unchanged. We changed `board_link.py` in two small places, each marked "team 19": the SAVE timeout, and `spp=` in the STREAM command.
