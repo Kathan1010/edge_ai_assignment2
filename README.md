@@ -6,6 +6,7 @@ Team: Mayank Bajaj, Gajera Kathan Jigneshkumar, Aaditya Sharma.
 The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed to the board. The board stores the recording (PSRAM, then flash), computes 40 log-mel features as the sound arrives, and sends them back. Every packet and frame is accounted for.
 
 ## The submission
+
 | What | Where |
 |---|---|
 | Single PDF (mission records 1-5, memo, LLM log, team reflection, data card) | submitted through the form |
@@ -16,13 +17,16 @@ The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed t
 | Demo run used in the video | `demo_run.py` |
 
 ## Our design in one line
+
 16 kHz · anti-alias filter on · int16 · S = 0.75 · COM port at 921,600 baud in real time · PSRAM → SAVE to flash (LittleFS) · 30/20 ms, nfft 512, 40 log-mels on the board in 447 µs per frame · 0 packets lost · board vs laptop 0.004 dB.
 
 ## Arduino IDE settings (Tools)
+
 Board **ESP32S3 Dev Module** · USB CDC On Boot **Enabled** · Flash Size **16MB (128Mb)** · PSRAM **OPI PSRAM** · Partition Scheme **Custom** (uses `doorbell_board_starter/partitions.csv`) · everything else default.
-Same as an arduino-cli board string: `esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=16M,PSRAM=opi,PartitionScheme=custom` (esp32 core 3.3.12).
+Same as an `arduino-cli` board string: `esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=16M,PSRAM=opi,PartitionScheme=custom` (esp32 core 3.3.12).
 
 ## Running it
+
 ```bash
 pip install numpy pyserial matplotlib
 # put the course file speech_pool.npz next to team_audio.py (not in this repo: it is the instructor's)
@@ -31,6 +35,7 @@ python demo_run.py --port COM9          # the whole demo: info, stream 144 clips
 ```
 
 ## Code by mission
+
 | Folder | What it does |
 |---|---|
 | `mission1/` | `mission1_pipe.py`: bytes/s vs baud, packet size, real-time table, USB speed sweep; `mission1_plots.py` |
