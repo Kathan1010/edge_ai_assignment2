@@ -67,7 +67,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", default="COM9")
     ap.add_argument("--speed", type=float, default=1.0, help="1 = real time")
+    ap.add_argument("--pause", action="store_true", help="wait for Enter between steps (for the video)")
     a = ap.parse_args()
+
+    def wait(next_step):
+        if a.pause:
+            input(f"{clock()}   ... press Enter for {next_step} ")
 
     say("Team 19 (ByteCrew) - The Doorbell's Ears - demo run")
     say(f"settings: fs={FS} Hz, anti-alias filter ON, {FMT}, scale S={S}, win={WIN} hop={HOP} nfft={NFFT}, "
@@ -84,6 +89,7 @@ def main():
     say(f"  flash chip        {info['flash_chip']:>12,} bytes")
     say(f"  file system total {info['fs_total']:>12,} bytes   (used {info['fs_used']:,})")
     say(f"  largest SRAM block {info['heap_largest']:>11,} bytes")
+    wait("STEP 2 (stream all 144 clips)")
 
     # ------------------------------------------------------------------ 2
     step(2, "stream all 144 clips")
@@ -120,6 +126,7 @@ def main():
         say(f"  {k:38s} {v}")
     say(f"  laptop side: feature frames received {len(r['features']):,} of {r['expected_features']:,} expected, "
         f"bad CRC on the way back {r['bad_crc_back']}")
+    wait("STEP 4 (SAVE to flash)")
 
     # ------------------------------------------------------------------ 4
     step(4, "SAVE to flash")
@@ -167,6 +174,7 @@ def main():
     say(f"  -> {'MATCH: the recording survived the power cut' if crc_back == crc_sent else 'MISMATCH'}"
         f"; byte-for-byte identical: {data == payload}")
     b.close()
+    wait("STEP 7 (loss counts and the dataset)")
 
     # ------------------------------------------------------------------ 7
     step(7, "loss counts and the dataset")
