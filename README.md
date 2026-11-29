@@ -1,7 +1,7 @@
 # Team 19 (ByteCrew): The Doorbell's Ears
 
 AI255TBD Edge AI · Module 2 · Assignment 2: sensor data acquisition on an ESP32-S3-DevKitC-1 N16R8.
-Team: Mayank Bajaj, Gajera Kathan Jigneshkumar, Aaditya Sharma.
+Team: Mayank Bajaj ([@mayank-bajaj-ai24](https://github.com/mayank-bajaj-ai24)), Gajera Kathan Jigneshkumar ([@Kathan1010](https://github.com/Kathan1010)), Aaditya Sharma.
 
 The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed to the board. The board stores the recording (PSRAM, then flash), computes 40 log-mel features as the sound arrives, and sends them back. Every packet and frame is accounted for.
 
@@ -10,7 +10,7 @@ The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed t
 | What | Where |
 |---|---|
 | Single PDF (mission records 1-5, memo, LLM log, team reflection, data card) | submitted through the form |
-| Board sketch (finished) | `doorbell_board_starter/doorbell_board_starter.ino`, `features.h`, `partitions.csv` |
+| Board sketch (finished) | `doorbell_board_starter/doorbell_board_starter.ino`, `doorbell_board_starter/features.h`, `doorbell_board_starter/partitions.csv` |
 | Dataset | `team19_dataset.npz` (7,199 frames × 40 log-mels, label, clip_id, first_sample, straddle) |
 | Data card | `data_card.md` |
 | Commitment memo | `commitment_memo.md` (also in the PDF) |
