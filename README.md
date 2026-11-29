@@ -9,7 +9,7 @@ The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed t
 
 | What | Where |
 |---|---|
-| Single PDF (mission records 1-5, memo, LLM log, team reflection, data card) | submitted through the form |
+| Single PDF (mission records 1-5, memo, LLM log, team reflection, data card) | [`reports/Team19_Assignment2_Doorbells_Ears.pdf`](reports/Team19_Assignment2_Doorbells_Ears.pdf) (also submitted through the form) |
 | Board sketch (finished) | `doorbell_board_starter/doorbell_board_starter.ino`, `doorbell_board_starter/features.h`, `doorbell_board_starter/partitions.csv` |
 | Dataset | `team19_dataset.npz` (7,199 frames × 40 log-mels, label, clip_id, first_sample, straddle) |
 | Data card | `data_card.md` |
