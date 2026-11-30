@@ -1,5 +1,5 @@
 """
-host_compare.py -- check features_fast.h against NumPy (and the starter) ON THE LAPTOP,
+host_compare.py -- check our features.h (doorbell_board_starter/) against NumPy (and the starter) ON THE LAPTOP,
 before flashing the board.  Team 19, Mission 3.
     g++ -O2 -o mission3/host_test.exe mission3/host_test.cpp
     python mission3/host_compare.py

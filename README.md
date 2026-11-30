@@ -41,7 +41,7 @@ python demo_run.py --port COM9          # the whole demo: info, stream 144 clips
 |---|---|
 | `mission1/` | `mission1_pipe.py`: bytes/s vs baud, packet size, real-time table, USB speed sweep; `mission1_plots.py` |
 | `mission2/` | `quant.py`: quantise/pack/unpack/SQNR; `mission2_signal.py`: aliasing and SQNR; `mission2_storage.py`: SRAM/PSRAM/flash/power-cut test |
-| `mission3/` | `features_np.py`: NumPy log-mel/MFCC; `features_fast.h` (= the board's features.h); `features_starter.h`; `host_test.cpp` + `host_compare.py`: board C++ tested on the laptop; `mission3_board.py`, `mission3_plots.py` |
+| `mission3/` | `features_np.py`: NumPy log-mel/MFCC; `features_starter.h` (the original slow version, for comparison); `host_test.cpp` + `host_compare.py`: board C++ tested on the laptop; `mission3_board.py`, `mission3_plots.py` |
 | `mission4/` | `mission4.py`: predict / run / account / speedtest / dataset; `mission4_plots.py` (label shift) |
 | `mission5/` | `mission5.py`: board runs for int8 / 8 kHz, laptop-vs-board differences, heat maps, nearest-centroid classifier |
 

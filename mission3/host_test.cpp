@@ -15,7 +15,7 @@ namespace starter {
 #include "features_starter.h"
 }
 namespace fast {
-#include "features_fast.h"
+#include "../doorbell_board_starter/features.h"   // our fast version, the one on the board
 }
 
 template <class PIPE, class CFG>
