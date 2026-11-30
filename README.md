@@ -15,6 +15,7 @@ The laptop plays the doorbell's microphone. The 144 team-19 clips are streamed t
 | Data card | `data_card.md` |
 | Commitment memo | `commitment_memo.md` (also in the PDF) |
 | Demo run used in the video | `demo_run.py` |
+| Demo video (12:10; unplug 7:17, replug 7:24) | [Google Drive](https://drive.google.com/file/d/1Cf4nrnfm_ura8Qx2dMxIy7Fcvwp9sPW3/view?usp=sharing) |
 
 ## Our design in one line
 
