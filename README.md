@@ -45,6 +45,27 @@ python demo_run.py --port COM9          # the whole demo: info, stream 144 clips
 | `mission4/` | `mission4.py`: predict / run / account / speedtest / dataset; `mission4_plots.py` (label shift) |
 | `mission5/` | `mission5.py`: board runs for int8 / 8 kHz, laptop-vs-board differences, heat maps, nearest-centroid classifier |
 
-Raw board outputs of mission 4/5 runs (`*.npz`) are not committed; each script re-creates them, and every number used in our PDF is in the committed `*.json` result files.
+## Results without running anything
+
+Every measurement we made is stored in this repository, so nothing needs to be re-run (and no board is needed) to check our numbers.
+
+| Mission | Stored results | Figures | Key numbers |
+|---|---|---|---|
+| 1. The pipe | `mission1/results_COM.json`, `results_USB.json` (every run: bytes/s, packets, losses) | `fig1_speed_vs_baud`, `fig2_packet_size`, `fig3_usb_speed_sweep` | COM 11.6 / 92.2 / 192 kB/s at 115,200 / 921,600 / 2,000,000 baud; USB zero loss up to 8x real time |
+| 2. What to send, where to keep it | `mission2/signal_results.json` (aliasing, SQNR), `storage_results.json` and `storage_results_before_fix.json` (SRAM, PSRAM, SAVE, power-cut CRC), `sent_payload_crc.npy` | `fig4_aliasing_spectra`, `fig5_sqnr_vs_scale`, `fig6_int8_clipping` | alias at 1,166 Hz; int16 81 dB vs int8 33 dB SQNR; SRAM 229,364 B; CRC 22121e22 after unplugging |
+| 3. Features on the board | `mission3/results.json` (starter vs ours: compute time, lag, board vs NumPy, speed sweep, variants) | `fig7_logmel_per_class`, `fig8_compute_time`, `fig9_speed_limit` | 1,860,094 us to 447 us per frame; within 0.0001 dB of NumPy |
+| 4. Nothing lost | `mission4/run_full.*`, `run_skip_old.*`, `run_skip_new.*` (`.npz` = every feature frame the board sent, `.json` = counts and accounting), `speedtest.json`, `label_shift.json`, `predictions.json`, `dataset_summary.json` | `fig10_label_shift` | 7,201/7,201 packets, 7,199/7,199 frames, 0 gaps; skip test reports exactly packets 10, 11, 200 |
+| 5. Laptop vs board | `mission5/board_*.npz` (board features for 5 settings), `board_*.json`, `results.json` (differences, classifier) | `fig11_difference_heatmaps`, `fig12_classifier` | 0.004 dB mean difference; 72.8% accuracy on laptop and board features |
+
+Scripts that only re-analyse the stored files (no board needed; those marked * also need the course file `speech_pool.npz` next to `team_audio.py`):
+
+```bash
+python mission1/mission1_plots.py               # figures 1-3 from the stored results
+python mission3/mission3_plots.py               # figures 8-9
+python mission4/mission4.py account --tag full  # * loss accounting of the stored full run
+python mission4/mission4.py dataset --tag full  # rebuild team19_dataset.npz from the stored board output
+python mission4/mission4_plots.py               # figure 10
+python mission5/mission5.py analyse             # * laptop vs board, heat maps, classifier
+```
 
 `team_audio.py` comes from the course template and is unchanged. We changed `board_link.py` in two small places, each marked "team 19": the SAVE timeout, and `spp=` in the STREAM command.
